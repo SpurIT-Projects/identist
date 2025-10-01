@@ -1,0 +1,69 @@
+{
+  "full_name": "ООО «Интеллектуальная стоматология»",
+  "short_name": "Интеллектуальная стоматология",
+  "UNP": "192253037",
+  "license": "Лицензия МЗ РБ М-7806 от 24.09.2014",
+  "address": {
+    "country": "Республика Беларусь",
+    "city": "г. Минск",
+    "street": "ул. Смолячкова 4, офис 42",
+    "postal_code": "220034",
+    "full_address": "220034, Республика Беларусь, г. Минск, ул. Смолячкова 4, офис 42"
+  },
+  "phones": [
+    {
+      "number": "+375 (17) 236-70-39",
+      "type": "city"
+    },
+    {
+      "number": "+375 (29) 933-90-97",
+      "type": "mobile",
+      "provider": "A1"
+    },
+    {
+      "number": "+375 (33) 696-90-97", 
+      "type": "mobile",
+      "provider": "МТС"
+    }
+  ],
+  "emails": [
+    "info@identist.by"
+  ],
+  "website": "https://identist.by",
+  "years_in_business": 10,
+  "founded_year": 2014,
+  "services": [
+    "Профессиональная гигиена полости рта",
+    "Лечение кариеса",
+    "Протезирование зубов",
+    "Хирургическая стоматология",
+    "Имплантация зубов",
+    "Эстетическая стоматология"
+  ],
+  "verified_sources": [
+    {
+      "source": "Official website",
+      "url": "https://identist.by",
+      "verified_date": "2025-09-18"
+    },
+    {
+      "source": "Contact page",
+      "url": "https://identist.by/contacts",
+      "verified_date": "2025-09-18"
+    },
+    {
+      "source": "Google search results",
+      "verified_date": "2025-09-18"
+    }
+  ],
+  "specializations": [
+    "Цифровая стоматология",
+    "Современные методы лечения",
+    "Безболезненные процедуры",
+    "Индивидуальный подход"
+  ],
+  "social_media": {
+    "present": true,
+    "note": "Упоминается на сайте в разделе контактов"
+  }
+}
